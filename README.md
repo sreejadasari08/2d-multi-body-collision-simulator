@@ -115,3 +115,10 @@ Generated CSV files are ignored by Git by default. Keep only small, intentional 
 ## Disclaimer
 
 This project is an educational prototype for learning and experimentation. It is not a certified physics engine. Validate numerical results and clearly document limitations before using it as a competition submission.
+## Simulation Results
+
+### 2D Collision Animation
+![Collision Animation](outputs/collision_animation.png)
+
+### Physics Metrics
+![Physics Metrics](outputs/physics_metrics.png)
